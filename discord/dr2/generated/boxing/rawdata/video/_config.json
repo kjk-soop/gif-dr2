@@ -1,0 +1,27 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 boxing v2: small quick hops (no step wording), strained face, fast fierce repeated punches, no sparkles",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: red boxing gloves appear on both of her fists; she bounces on both feet in small quick hops in place, fists raised in a guard. Shot 2: while hopping, she throws fast, fierce punches toward the camera, alternating the left and right fist again and again, her whole body twisting with each punch. Shot 3: she keeps hopping in guard and finishes with a few more rapid punches. Her face stays strained with effort: brows furrowed, eyes sharp, teeth clenched.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round dark-red eyes always wide open, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a bow knot, black dolphin shorts, pink striped socks. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/boxing/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "previz_prefix": "The character is [Image 1]. [Video 1] — camera path, framing and cut timing only; nothing visual carries over. Use this previz video as the reference for composition, camera movement and cut transitions, and match it 1:1. Colour key: the purple figure is the character in [Image 1]; the grey blocks are the set. Keep only their place, facing, size and motion; discard the flat colours, facets and tone bands — the final pixels contain no guide colour, never coloured blocks or mannequins. Camera feel: subtle physical operator settling — momentum and weight, a small settle at each stop; no handheld sway or shake, never digital jitter. 180-degree shutter: natural directional motion blur only in proportion to the speed already visible, never changing the path, timing or stops, resolving into a sharp, readable face whenever the camera settles; no ghosting, no stutter, no strobing. Real-time speed throughout; nothing floats, nothing teleports. Motion feel: for people and objects, the previz sets only where each goes, which way it faces and when it stops — keep these 1:1. Whenever a body or object moves, it has real weight, inertia and follow-through, never the stiff, evenly eased motion of the guide blocks; whatever the previz holds still stays still."
+  }
+}

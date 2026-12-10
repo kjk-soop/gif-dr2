@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: the girl spins one full turn in place and stands relaxed, arms at her sides. Shot 2: she spins one full turn, then spreads her legs apart and raises both arms up in a cheer. Shot 3: she spins one full turn, then strikes a fighting pose with both fists clenched in front of her chest. Shot 4: she spins one full turn, then sits down on the ground. Shot 5: she spins one full turn, then lies down on her back. Shot 6: she stands up, spins one full turn, closes one eye in a cute wink and holds up a V sign. Each pose flows straight into the next spin, and her face stays cute throughout.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 10,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "dr2 base_make v2: new base.png (gray drawstring bow), no sparkles/no fluttering"
+}

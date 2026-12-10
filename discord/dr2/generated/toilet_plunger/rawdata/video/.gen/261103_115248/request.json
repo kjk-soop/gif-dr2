@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: the girl takes her hand off the toilet and grabs the red-handled rubber plunger, then presses its cup into the bowl, where the head of a small plain white humanoid figure sticks up; she pumps the plunger down and up twice. Shot 2: she pulls the plunger up and the white figure comes out stuck to the rubber cup, dripping with water. Shot 3: she lifts the plunger with the figure hanging on it and turns to the camera with a cute smile. The toilet stays at the same spot for the whole clip.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round dark-red eyes always wide open, small cute smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a bow knot, black dolphin shorts, pink striped socks. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl, the toilet, the plunger and the white figure in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. The toilet keeps its exact design: same shape, same light gray color, same tank with side handle.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/toilet_plunger/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "dr2 toilet_plunger v3: opens with taking hand off toilet and grabbing the plunger; removed no-sparkles/no-fluttering sentence"
+}

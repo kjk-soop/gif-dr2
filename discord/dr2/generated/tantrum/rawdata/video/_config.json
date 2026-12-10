@@ -1,0 +1,25 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 tantrum v1: high-angle diagonal view, lying tantrum (frown + flailing) -> freeze, peek with eyes slightly open -> tantrum again. Suffix drops _common's 'eyes always wide open' and 'Static camera' (conflict with this motion).",
+  "prompt": "[Motion] The camera smoothly rises to a slightly high angle looking diagonally down at her, then holds. Shot 1: she flops onto her back on the floor and throws a tantrum: face scrunched in a frown, eyes squeezed shut, flailing both arms and kicking both legs up and down rapidly. Shot 2: she suddenly freezes mid-flail, arms and legs held still; her frown softens and she opens both eyes just a little, peeking sideways to check if anyone is watching. Shot 3: she squeezes her eyes shut, frowns again, and resumes flailing her arms and kicking her legs wildly.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks. [Constraints] Starting from this image. Same proportions, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout, including the floor she lies on. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/tantrum/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 8,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "playback_speed": 1.0,
+  "max_total_ms": 100000000,
+  "note": "same as boxing: no time cap, real-time speed, no last-frame hold"
+}

@@ -1,0 +1,263 @@
+{
+  "video": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/00_input/video/boxing_orig.mp4",
+  "info": {
+    "file": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/00_input/video/boxing_orig.mp4",
+    "duration": 5.042,
+    "width": 960,
+    "height": 960,
+    "fps": 24.0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_transfer": "",
+    "color_primaries": "",
+    "hdr": false,
+    "rotation": 0,
+    "has_audio": false,
+    "audio_codec": null,
+    "size_bytes": 3958015
+  },
+  "cut_source": "auto(확정 scene>=0.30, 후보 0.12~0.30)",
+  "interval": 0.25,
+  "candidates": [
+    {
+      "t": 1.875,
+      "score": 0.125
+    },
+    {
+      "t": 3.542,
+      "score": 0.125
+    }
+  ],
+  "cuts": [
+    {
+      "id": "C01",
+      "start": 0.0,
+      "end": 5.042,
+      "dur": 5.042,
+      "frames": {
+        "a": {
+          "t": 0.05,
+          "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/cuts/C01_a.jpg"
+        },
+        "m": {
+          "t": 2.521,
+          "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/cuts/C01_m.jpg"
+        },
+        "z": {
+          "t": 4.992,
+          "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/cuts/C01_z.jpg"
+        },
+        "full": {
+          "t": 0.05,
+          "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/cuts_full/C01_a.png"
+        }
+      },
+      "motion": {
+        "pan_x_pct": 1.0,
+        "tilt_y_pct": -1.6,
+        "zoom": 1.098,
+        "jitter_pct": 6.43,
+        "hint": "확대(푸시인/줌인) 약 1.10배 · 흔들림 있음(핸드헬드 느낌, 지터 6.4%) — 자동 추정(피사체 움직임과 섞임), 프레임으로 확인할 것"
+      }
+    }
+  ],
+  "every": [
+    {
+      "t": 0.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 0.167,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.17.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 0.333,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.33.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 0.5,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.50.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 0.667,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.67.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 0.833,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0000.83.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.167,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.17.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.333,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.33.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.5,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.50.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.667,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.67.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 1.833,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0001.83.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 2.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": true
+    },
+    {
+      "t": 2.167,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.17.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 2.333,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.33.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 2.5,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.50.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 2.667,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.67.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 2.833,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0002.83.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 3.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0003.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 3.25,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0003.25.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 3.5,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0003.50.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 3.75,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0003.75.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": true
+    },
+    {
+      "t": 4.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0004.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 4.25,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0004.25.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 4.5,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0004.50.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 4.75,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0004.75.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    },
+    {
+      "t": 5.0,
+      "path": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/every/t0005.00.jpg",
+      "cut": "C01",
+      "cut_start": false,
+      "candidate": false
+    }
+  ],
+  "sheets": {
+    "cuts": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/sheet_cuts.jpg",
+    "every": [
+      "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/sheet_every_01.jpg",
+      "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/01_frames/sheet_every_02.jpg"
+    ]
+  },
+  "audio": null
+}

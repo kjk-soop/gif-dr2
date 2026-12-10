@@ -1,0 +1,25 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. She sits on the ground holding the chip bag in her lap, in the same pose at the first and last frame (seamless loop). 0-2s: she takes one potato chip with one hand, lifts it to her mouth and bites it, chewing happily. 2-3.4s: she lowers her hand and rests, smiling. 3.4-4.4s: she eats a second chip the same way. 4.4-7s: she sways gently left and right with a big happy smile, then settles back into exactly the starting pose with eyes open. She eats only two chips in total. The pig face on top of the hood stays frozen and never changes: its two small dot eyes stay open, snout and ears fixed.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, black hair, big round dark-red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, pink pig-costume onesie with pig-ear hood, round pink pig snout nose, curly pig tail. [Constraints] The pig face on the hood is a fixed print: unchanged expression, eyes never close. Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/pig_chips_first/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 7,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "previz_prefix": "The character is [Image 1]. [Video 1] — body motion rhythm, framing and timing only; nothing visual carries over. Colour key: the purple figure is the character in [Image 1], sitting; the orange block is her potato chip bag; the grey blocks are the set. Keep only their place, size and motion; the final pixels contain no guide colour, never coloured blocks or mannequins. Locked-off static camera — the frame, angle and height never move. The video starts and ends in the same pose (seamless loop)."
+  },
+  "note": "dr2 pig_chips: 7s, looping previz (rest pose at 0 and 7s), hood pig face fixed"
+}

@@ -1,0 +1,24 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. She sits on the ground holding the chip bag in her lap. Shot 1 (0-1.2s): she takes a potato chip from the bag with one hand, lifts it to her mouth and bites it, chewing happily with puffed cheeks. Shot 2 (1.2-3.6s): she repeats, taking another chip and eating it, eyes closing in a blissful smile, her whole body swaying slightly forward and back with delight. Shot 3 (3.6-5s): she sways gently left and right, still chewing with a big happy smile, and ends exactly in the starting pose of the first frame (seamless loop). The pig face on top of the hood stays frozen and never changes: its two small dot eyes stay open, snout and ears fixed.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, black hair, big round dark-red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, pink pig-costume onesie with pig-ear hood, round pink pig snout nose, curly pig tail. [Constraints] The pig face on the hood is a fixed print: unchanged expression, eyes never close. Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/pig_chips_first/base.png",
+    "last_frame": "output/discord/dr2/00_resource/01_key_frame/pig_chips_first/base.png",
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": null
+  },
+  "note": "dr2 pig_chips: loop (last_frame = first frame, no previz), hood pig face fixed"
+}

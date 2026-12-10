@@ -1,0 +1,29 @@
+{
+  "prompt": "[Motion] 0–2s: the girl stands facing the camera with both hands behind her back, swaying gently with a playful closed-mouth smile; then she swings a wrapped red gift box with a white ribbon out from behind her back with both hands, holding it out toward the camera, breaking into a big open-mouthed beaming smile with crescent-shaped happy eyes. From 2s the camera pushes in on the box. At about 2.7s the lid springs open, and a moment later a white cartoon glove on a short coiled spring pops out of the open box, bouncing and wobbling; the camera tilts up to follow it. From about 3.5s to 5s the glove holds facing the camera, back of the hand toward the lens, only its middle finger raised, flipping off the camera. From about 5s she swings the box with the glove aside to her left (screen right) with both hands, the glove still flipping off the camera, and the camera tilts up to her face: until the end she squints her eyes into happy crescents and gives a shy, mischievous, bashful smile looking at the camera.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks. [Constraints] EXACT SAME proportions and colours as the reference images for the whole clip. The frame shows ONLY the girl and the jack-in-the-box, as a clean picture. The background is a FLAT, PLAIN, UNIFORM vivid green chroma-key (#00FF00), PERFECTLY CLEAN AND EMPTY from the first frame to the last, even while she smiles. Her hood, hair and clothes hang still and settled; only her body, face and hands move. Absolutely no sparkles, stars, glitter, twinkles or light particles anywhere in the frame, especially around the glove and the box; the green background stays perfectly empty and flat. The lid stays attached to the box at all times and moves with it.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 7,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/discord/dr2/00_resource/02_video/base_make/frame/035.png",
+      "output/discord/dr2/00_resource/02_video/base_make/frame/019.png"
+    ],
+    "previz_prefix": "[Image 1] is the girl from the front and [Image 2] is the same girl from the back. [Video 1] — camera path, framing and cut timing only; nothing visual carries over. Use this previz video as the reference for composition, camera movement and cut transitions, and match it 1:1. Colour key: the purple figure is the girl from [Image 1] and [Image 2]; the dark purple balls are her hands; the orange block with its orange lid is the wrapped red gift box with the white ribbon, which is a hollow jack-in-the-box: the orange walls are its outer walls and the cyan panels are the inside lining of the open box (use a plain interior, never cyan); the magenta block is a white cartoon glove with a white cuff and the thin magenta bar on top of it is its raised middle finger; the thin yellow discs are a short coiled metal spring under the glove; the grey floor and wall are placement guides only and the final background is the flat green chroma-key. Keep only their place, facing, size and motion; discard the flat colours, facets and tone bands — the final pixels contain no guide colour, never coloured blocks or mannequins. Camera feel: one continuous shot, no cut. For the first 2s the camera is locked-off and static on a full-body shot (frame, angle, height and horizon never move). From 2s it pushes in toward the box, tilts up to follow the glove as it pops out, holds in a close-up on the box and glove, then from about 5s tilts up toward her face as the box is swung aside, ending on a close framing of her face until the end; no shake."
+  },
+  "note": "dr2 gift_combo v2: previz gift_combo v6 (lid linked, hollow box, earlier opening), 480p 7s"
+}

@@ -1,0 +1,5 @@
+{
+  "playback_speed": 1.0,
+  "max_total_ms": 100000000,
+  "note": "user request: no time cap, no frame cap, no size cap (defaults max_bytes 2e9), no frame skip, real-time speed, no last-frame hold"
+}

@@ -1,0 +1,4 @@
+.frame/
+_cache/
+.cache/
+__pycache__/

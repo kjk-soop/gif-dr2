@@ -1,0 +1,25 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 sleepwear_goodnight v7: quick early push-in with slight upward drift, then fixed; outfit change after; then yawn and wave (user request).",
+  "prompt": "[Motion] Shot 1: in the first moments the camera quickly pushes in while drifting slightly upward to a close-up on the girl's face and upper body, feet out of frame, then stays fixed for the rest of the clip. Shot 2: her gray hoodie changes into a cute green pajama top printed with a large frog face silhouette pattern, with a matching frog-patterned hood over her hair. Shot 3: she raises one small hand to her mouth and gives a big sleepy yawn, mouth wide open, eyes squeezed shut for a moment. The frog pattern and the pink pig hairpin keep a fixed face with no expression change. Shot 4: she opens her eyes wide again, smiles the small cat-mouth smile, and waves one hand at the camera to say good night.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair, big round red eyes (open wide except while yawning), small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout; the pajamas are a distinct frog pattern in a darker green so they stay visible. No sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/sleepwear_goodnight/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 8,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

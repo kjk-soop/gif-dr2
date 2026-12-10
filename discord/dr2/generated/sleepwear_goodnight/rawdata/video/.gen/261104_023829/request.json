@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Slow push-in from the full view to a close-up on the girl's face and upper body, ending with her feet out of frame. Shot 1: as the camera pushes in, her gray hoodie changes into a cute green pajama top with a frog face pattern, with a matching frog-patterned hood over her hair. Shot 2: she raises one small hand to her mouth and gives a big sleepy yawn, mouth wide open, eyes squeezed shut for a moment. The frog pattern and the pink pig hairpin keep a fixed face with no expression change. Shot 3: she opens her eyes wide again, smiles the small cat-mouth smile, and waves one hand at the camera to say good night.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair, big round red eyes (open wide except while yawning), small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout; the pajamas are a distinct frog pattern in a darker green so they stay visible. No sparkles or particle effects.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/00_resource/01_key_frame/stand.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "dr2 sleepwear_goodnight v5: push-in to face/upper body (feet out of frame) during outfit change; frog pattern and pig hairpin have no expression change; face-only/everything-still wording removed (user request)."
+}

@@ -1,0 +1,9 @@
+{
+  "values": {
+    "brighten_factor": 1.1,
+    "gamma": 0.9,
+    "saturation": 1.05,
+    "highlight_lift": 0.3
+  },
+  "note": "RECONSTRUCTED after the 2026-09-22 data-loss incident: recovered verbatim from output/discord/ham/<old-stage>/.run/defaults.json, which explicitly notes it was itself copied FROM this same ksc stage's defaults.json before the incident. High confidence, exact match. 2026: gamma 0.9 / saturation 1.05 / highlight_lift 0.3 added as dr2 default (user request: fairer, radiant skin tone for all items)."
+}

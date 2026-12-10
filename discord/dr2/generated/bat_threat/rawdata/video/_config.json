@@ -1,0 +1,25 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 bat_threat v2: taps bat end on left palm at least twice; eyes open and smiling (not closed)",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: a shadow falls over her face; she pulls a wooden baseball bat out from behind her back with her right hand. Shot 2: she lightly taps the end of the bat on the open palm of her left hand at least twice, in a menacing rhythm. Throughout, her eyes stay open and smile with the lower lids lifted, dark red pupils visible, and her mouth is curved in a slow steady smile, her face dark in shadow.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a bow knot, black dolphin shorts, pink striped socks. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl and the bat in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/bat_threat/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

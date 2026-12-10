@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "gift — 등 뒤에서 선물을 꺼내 활짝 웃으며 내밂 5초",
+    "version": "v4",
+    "from_cuesheet": "02_cuesheet/cuesheet.json",
+    "forbidden_colors": "hero = 살구·회색·검정·분홍 / 최종 배경 = 녹색 크로마 → 녹색·라임 계열도 안 씀(선물 lime ✕ → orange)",
+    "direction_grid": {
+      "order": [
+        "down",
+        "right",
+        "up",
+        "left"
+      ],
+      "cols": 2,
+      "rows": 2
+    }
+  },
+  "render": {
+    "width": 1024,
+    "height": 1024,
+    "fps": 24,
+    "duration": 4,
+    "engine": "WORKBENCH"
+  },
+  "palette": {
+    "down": "purple",
+    "right": "purple",
+    "up": "purple",
+    "left": "purple"
+  },
+  "world": {
+    "floor": true
+  },
+  "objects": [
+    {
+      "id": "down",
+      "kind": "person",
+      "height": 0.9,
+      "body": "chibi",
+      "facing_marker": true,
+      "keys": [
+        {
+          "t": 0.0,
+          "pos": [
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          "rot": 0.0
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "kind": "person",
+      "height": 0.9,
+      "body": "chibi",
+      "facing_marker": true,
+      "keys": [
+        {
+          "t": 0.0,
+          "pos": [
+            0.57,
+            0.9938,
+            0.0
+          ],
+          "rot": 90.0
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "kind": "person",
+      "height": 0.9,
+      "body": "chibi",
+      "facing_marker": true,
+      "keys": [
+        {
+          "t": 0.0,
+          "pos": [
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          "rot": 180.0
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "kind": "person",
+      "height": 0.9,
+      "body": "chibi",
+      "facing_marker": true,
+      "keys": [
+        {
+          "t": 0.0,
+          "pos": [
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          "rot": -90.0
+        }
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "id": "C1",
+      "start": 0.0,
+      "end": 4.0,
+      "camera": {
+        "move": "고정 카메라(4방향 시트)",
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "look_offset": [
+          0,
+          0,
+          0.45
+        ],
+        "fixed": true,
+        "horizon_lock": true,
+        "keys": [
+          {
+            "t": 0.0,
+            "az": 0.0,
+            "dist": 5.347,
+            "h": 4.194,
+            "lens": 85.0
+          }
+        ]
+      }
+    }
+  ]
+}

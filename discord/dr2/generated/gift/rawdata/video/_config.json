@@ -1,0 +1,31 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 gift v2: fixed camera + horizon lock previz (output/previz/discord_dr2/gift v4), front/back refs 035/019, 480p 5s",
+  "prompt": "[Motion] The girl stands facing the camera with both hands hidden behind her back, swaying gently side to side with a playful closed-mouth smile. Then she swings a wrapped red gift box with a white ribbon out from behind her back around her right side and holds it out toward the camera with both hands, breaking into a big open-mouthed beaming smile with crescent-shaped happy eyes, and keeps holding the gift out while swaying happily.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks. [Constraints] Same proportions as the reference images, no color shift or body distortion. Keep only the girl and the gift in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles, stars, glitter, twinkles, hearts, light flares or any other effects around her at any time, even while she beams; the green background stays completely empty except for the girl and the gift, no fluttering of the hood, hair or clothes.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/gift/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/discord/dr2/00_resource/02_video/base_make/frame/035.png",
+      "output/discord/dr2/00_resource/02_video/base_make/frame/019.png"
+    ],
+    "previz_prefix": "[Image 1] is the girl from the front and [Image 2] is the same girl from the back. [Video 1] — camera path, framing and cut timing only; nothing visual carries over. Use this previz video as the reference for composition, camera movement and cut transitions, and match it 1:1. Colour key: the purple figure is the girl from [Image 1] and [Image 2]; the dark purple balls are her hands; the orange block is the wrapped gift box; the grey floor and wall are placement guides only and the final background is the flat green chroma-key. Keep only their place, facing, size and motion; discard the flat colours, facets and tone bands — the final pixels contain no guide colour, never coloured blocks or mannequins. Camera feel: locked-off static camera — the frame, angle, height and horizon never move; no push-in, no pan, no shake. Motion feel: for people and objects, the previz sets only where each goes, which way it faces and when it stops — keep these 1:1. Whenever a body or object moves, it has real weight, inertia and follow-through, never the stiff, evenly eased motion of the guide blocks; whatever the previz holds still stays still."
+  }
+}

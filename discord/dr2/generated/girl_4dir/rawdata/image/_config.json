@@ -1,0 +1,22 @@
+{
+  "prompt": "A 2x2 character turnaround sheet of the same chibi girl from the first two reference images (front and back views): top-left she faces the viewer, top-right she faces screen right in side view, bottom-left she shows her back, bottom-right she faces screen left in side view. Seen slightly from above, full body, standing relaxed with arms down, neutral pose, identical design, colours and proportions in all four. Large black hair inside a gray hood, pink pig hairpin, gray hoodie with the drawstrings tied in a bow, black shorts, pink striped socks, no shoes. Flat vivid green chroma-key background (#00FF00) everywhere, the four figures well separated with empty green space between them, no text, no borders, no grid lines, no shadows on the background.",
+  "max_dimension": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/dr2/00_resource/02_video/base_make/frame/035.png",
+    "additional_reference_images": [
+      "output/discord/dr2/00_resource/02_video/base_make/frame/019.png"
+    ],
+    "size": "2048x2048",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null,
+    "composition_image": "output/discord/dr2/00_resource/00_previz/girl_4dir/review/preview.png",
+    "previz_prefix": "The last reference image is a placement guide only: its four purple blocks are the same character seen from the front (top-left), facing screen right (top-right), from the back (bottom-left) and facing screen left (bottom-right). Keep each block's position, size and facing exactly and never cross into another cell; the final image contains no purple or grey blocks."
+  },
+  "note": "dr2 girl_4dir: 4-direction sheet (topdown 35deg), previz 00_previz/girl_4dir, refs base_make 035 front + 019 back"
+}

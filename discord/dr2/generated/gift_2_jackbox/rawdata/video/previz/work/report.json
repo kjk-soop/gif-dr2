@@ -1,0 +1,161 @@
+{
+  "spec": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\specs\\previz_spec_v10.json",
+  "out": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final",
+  "video": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final\\previz.mp4",
+  "info": {
+    "file": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final\\previz.mp4",
+    "duration": 4.0,
+    "width": 640,
+    "height": 640,
+    "fps": 24.0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_transfer": "",
+    "color_primaries": "",
+    "hdr": false,
+    "rotation": 0,
+    "has_audio": false,
+    "audio_codec": null,
+    "size_bytes": 146726
+  },
+  "qc": {
+    "cuts": {
+      "C1": {
+        "objects": {
+          "hero": {
+            "max_screen_pct": 85.4,
+            "visible_frames": 33,
+            "clipped_frames": 29,
+            "checked": 33,
+            "min_cam_dist_m": 0.75
+          },
+          "gift": {
+            "max_screen_pct": 21.3,
+            "visible_frames": 33,
+            "clipped_frames": 24,
+            "checked": 33,
+            "min_cam_dist_m": 0.69
+          },
+          "lid": {
+            "max_screen_pct": 16.5,
+            "visible_frames": 33,
+            "clipped_frames": 0,
+            "checked": 33,
+            "min_cam_dist_m": 0.87
+          },
+          "glove": {
+            "max_screen_pct": 9.7,
+            "visible_frames": 27,
+            "clipped_frames": 0,
+            "checked": 27,
+            "min_cam_dist_m": 0.71
+          },
+          "finger": {
+            "max_screen_pct": 1.6,
+            "visible_frames": 27,
+            "clipped_frames": 1,
+            "checked": 27,
+            "min_cam_dist_m": 0.72
+          },
+          "spring": {
+            "max_screen_pct": 4.2,
+            "visible_frames": 27,
+            "clipped_frames": 21,
+            "checked": 27,
+            "min_cam_dist_m": 0.72
+          }
+        },
+        "camera_mode": "free"
+      }
+    },
+    "objects": {
+      "hero": {
+        "kind": "person",
+        "color": "hero"
+      },
+      "gift": {
+        "kind": "prop",
+        "color": "gift"
+      },
+      "lid": {
+        "kind": "prop",
+        "color": "lid"
+      },
+      "glove": {
+        "kind": "product",
+        "color": "glove"
+      },
+      "finger": {
+        "kind": "product",
+        "color": "finger"
+      },
+      "spring": {
+        "kind": "prop",
+        "color": "spring"
+      }
+    },
+    "warnings": [
+      "C1: hero가 화면의 85%를 덮음(정본 한도 75% — 넘으면 배경·라벨 붕괴 위험)",
+      "C1: 카메라가 hero 몸 표면에 0.75m까지 붙음(정본 마진 0.80m — 레퍼런스가 그렇게 붙는 컷이면 이유를 적고 진행)"
+    ],
+    "facing_marker": [],
+    "facing_to_lens": {
+      "hero": [
+        [
+          0.0,
+          0,
+          "정면"
+        ],
+        [
+          0.5,
+          0,
+          "정면"
+        ],
+        [
+          1.0,
+          0,
+          "정면"
+        ],
+        [
+          1.5,
+          0,
+          "정면"
+        ],
+        [
+          2.0,
+          0,
+          "정면"
+        ],
+        [
+          2.5,
+          0,
+          "정면"
+        ],
+        [
+          3.0,
+          0,
+          "정면"
+        ],
+        [
+          3.5,
+          0,
+          "정면"
+        ]
+      ]
+    },
+    "engine": "BLENDER_WORKBENCH",
+    "frames": 96
+  },
+  "seedance_video_ok": true,
+  "quick": false,
+  "warnings": [],
+  "compare": null,
+  "blend": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final\\previz.blend",
+  "compare_prev": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final\\compare_prev.mp4",
+  "sheet_compare_prev": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_jackbox\\03_previz\\renders\\v10_final\\sheet_compare_prev.jpg",
+  "diff_prev": [
+    "바뀐 물체 hero: rot 0.00~0.62초(최대 3.0°)",
+    "카메라 C1: 카메라·시각 칸이 다름",
+    "그대로인 물체 5개"
+  ]
+}

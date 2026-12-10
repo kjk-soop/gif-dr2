@@ -1,0 +1,29 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 gift_1_pull v4: generated REVERSED from gift_2_jackbox frame 1 (continuity end = that exact frame); the raw clip puts the box away behind her back, is reversed at export so video.mp4 ends exactly on that frame. prompt = forward description, prompt_reverse = the original reversed-generation prompt.",
+  "prompt": "[Motion] The girl stands facing the camera with both hands hidden behind her back, swaying gently, then swings the wrapped red gift box out from behind her back and holds it out toward the camera with both hands, beaming with a big open-mouthed smile.",
+  "prompt_reverse": "[Motion] The girl stands facing the camera holding a wrapped red gift box with a white ribbon in both hands in front of her chest, beaming with a big open-mouthed smile and crescent-shaped happy eyes. Then she swings the gift box away around her right side and tucks it behind her back with both hands, until both hands are hidden behind her back, her smile shrinking into a playful closed-mouth smile, and she ends standing still facing the camera, swaying gently, with the box and both hands completely hidden behind her back: the gift box is fully hidden behind her body and no part of it, no corner, edge, ribbon or red colour, is visible anywhere beside, below or above her body from the camera view; only her gray hoodie, black shorts and pink socks are visible.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks. [Constraints] Same proportions as the reference images, no color shift or body distortion. Keep only the girl and the gift in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles, stars, glitter, twinkles, hearts, light flares or any other effects around her at any time, even while she beams; the green background stays completely empty except for the girl and the gift, no fluttering of the hood, hair or clothes.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "continuity": {
+    "mode": "end",
+    "with": "gift_2_jackbox",
+    "frame": "first"
+  }
+}

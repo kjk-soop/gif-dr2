@@ -1,0 +1,6 @@
+{
+  "last_frame_hold_frames": 10,
+  "playback_speed": 1.0,
+  "max_total_ms": 100000000,
+  "note": "same as toilet_flush: hold last frame 10 extra frames, real-time speed, no time cap"
+}

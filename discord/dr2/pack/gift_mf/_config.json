@@ -1,0 +1,1 @@
+{"playback_speed": 1.0, "max_total_ms": 100000000, "last_frame_hold_frames": 15, "note": "no size cap (defaults 2GB), no frame limit, no time cap, no frame skip, real-time speed, last frame held 15 extra frames (0.625s)"}

@@ -1,0 +1,311 @@
+{
+  "spec": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\specs\\previz_spec_v9.json",
+  "out": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final",
+  "video": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final\\previz.mp4",
+  "info": {
+    "file": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final\\previz.mp4",
+    "duration": 8.0,
+    "width": 640,
+    "height": 640,
+    "fps": 24.0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_transfer": "",
+    "color_primaries": "",
+    "hdr": false,
+    "rotation": 0,
+    "has_audio": false,
+    "audio_codec": null,
+    "size_bytes": 226269
+  },
+  "qc": {
+    "cuts": {
+      "C1": {
+        "objects": {
+          "hero": {
+            "max_screen_pct": 86.0,
+            "visible_frames": 65,
+            "clipped_frames": 45,
+            "checked": 65,
+            "min_cam_dist_m": 0.75
+          },
+          "box_floor": {
+            "max_screen_pct": 7.1,
+            "visible_frames": 41,
+            "clipped_frames": 3,
+            "checked": 65,
+            "min_cam_dist_m": 0.76
+          },
+          "box_front": {
+            "max_screen_pct": 18.2,
+            "visible_frames": 65,
+            "clipped_frames": 27,
+            "checked": 65,
+            "min_cam_dist_m": 0.69
+          },
+          "box_back": {
+            "max_screen_pct": 12.8,
+            "visible_frames": 65,
+            "clipped_frames": 24,
+            "checked": 65,
+            "min_cam_dist_m": 0.84
+          },
+          "box_left": {
+            "max_screen_pct": 4.2,
+            "visible_frames": 65,
+            "clipped_frames": 27,
+            "checked": 65,
+            "min_cam_dist_m": 0.69
+          },
+          "box_right": {
+            "max_screen_pct": 3.4,
+            "visible_frames": 65,
+            "clipped_frames": 27,
+            "checked": 65,
+            "min_cam_dist_m": 0.69
+          },
+          "lin_floor": {
+            "max_screen_pct": 4.3,
+            "visible_frames": 41,
+            "clipped_frames": 2,
+            "checked": 65,
+            "min_cam_dist_m": 0.77
+          },
+          "lin_back": {
+            "max_screen_pct": 9.9,
+            "visible_frames": 65,
+            "clipped_frames": 24,
+            "checked": 65,
+            "min_cam_dist_m": 0.84
+          },
+          "lin_left": {
+            "max_screen_pct": 2.7,
+            "visible_frames": 65,
+            "clipped_frames": 26,
+            "checked": 65,
+            "min_cam_dist_m": 0.7
+          },
+          "lin_right": {
+            "max_screen_pct": 1.8,
+            "visible_frames": 65,
+            "clipped_frames": 26,
+            "checked": 65,
+            "min_cam_dist_m": 0.7
+          },
+          "lid": {
+            "max_screen_pct": 6.7,
+            "visible_frames": 23,
+            "clipped_frames": 1,
+            "checked": 25,
+            "min_cam_dist_m": 0.82
+          },
+          "glove": {
+            "max_screen_pct": 9.8,
+            "visible_frames": 42,
+            "clipped_frames": 0,
+            "checked": 42,
+            "min_cam_dist_m": 0.71
+          },
+          "finger": {
+            "max_screen_pct": 1.6,
+            "visible_frames": 42,
+            "clipped_frames": 0,
+            "checked": 42,
+            "min_cam_dist_m": 0.72
+          },
+          "coil1": {
+            "max_screen_pct": 0.8,
+            "visible_frames": 42,
+            "clipped_frames": 0,
+            "checked": 42,
+            "min_cam_dist_m": 0.72
+          },
+          "coil2": {
+            "max_screen_pct": 0.9,
+            "visible_frames": 42,
+            "clipped_frames": 1,
+            "checked": 42,
+            "min_cam_dist_m": 0.72
+          },
+          "coil3": {
+            "max_screen_pct": 0.9,
+            "visible_frames": 42,
+            "clipped_frames": 2,
+            "checked": 42,
+            "min_cam_dist_m": 0.73
+          }
+        },
+        "camera_mode": "free"
+      }
+    },
+    "objects": {
+      "hero": {
+        "kind": "person",
+        "color": "hero"
+      },
+      "box_floor": {
+        "kind": "prop",
+        "color": "box_floor"
+      },
+      "box_front": {
+        "kind": "prop",
+        "color": "box_front"
+      },
+      "box_back": {
+        "kind": "prop",
+        "color": "box_back"
+      },
+      "box_left": {
+        "kind": "prop",
+        "color": "box_left"
+      },
+      "box_right": {
+        "kind": "prop",
+        "color": "box_right"
+      },
+      "lin_floor": {
+        "kind": "prop",
+        "color": "lin_floor"
+      },
+      "lin_back": {
+        "kind": "prop",
+        "color": "lin_back"
+      },
+      "lin_left": {
+        "kind": "prop",
+        "color": "lin_left"
+      },
+      "lin_right": {
+        "kind": "prop",
+        "color": "lin_right"
+      },
+      "lid": {
+        "kind": "prop",
+        "color": "lid"
+      },
+      "glove": {
+        "kind": "product",
+        "color": "glove"
+      },
+      "finger": {
+        "kind": "product",
+        "color": "finger"
+      },
+      "coil1": {
+        "kind": "prop",
+        "color": "coil1"
+      },
+      "coil2": {
+        "kind": "prop",
+        "color": "coil2"
+      },
+      "coil3": {
+        "kind": "prop",
+        "color": "coil3"
+      }
+    },
+    "warnings": [
+      "C1: hero가 화면의 86%를 덮음(정본 한도 75% — 넘으면 배경·라벨 붕괴 위험)",
+      "C1: 카메라가 hero 몸 표면에 0.75m까지 붙음(정본 마진 0.80m — 레퍼런스가 그렇게 붙는 컷이면 이유를 적고 진행)",
+      "마지막 프레임에서 카메라가 완전히 멈춤 — 의도한 정지면 마지막 컷 camera.hold_reason에 이유를 적고, 아니면 끝까지 조금이라도 움직이게(정본: 정지로 길이 메우기 금지)"
+    ],
+    "facing_marker": [],
+    "facing_to_lens": {
+      "hero": [
+        [
+          0.0,
+          0,
+          "정면"
+        ],
+        [
+          0.5,
+          0,
+          "정면"
+        ],
+        [
+          1.0,
+          0,
+          "정면"
+        ],
+        [
+          1.5,
+          0,
+          "정면"
+        ],
+        [
+          2.0,
+          0,
+          "정면"
+        ],
+        [
+          2.5,
+          0,
+          "정면"
+        ],
+        [
+          3.0,
+          0,
+          "정면"
+        ],
+        [
+          3.5,
+          0,
+          "정면"
+        ],
+        [
+          4.0,
+          0,
+          "정면"
+        ],
+        [
+          4.5,
+          0,
+          "정면"
+        ],
+        [
+          5.0,
+          0,
+          "정면"
+        ],
+        [
+          5.5,
+          0,
+          "정면"
+        ],
+        [
+          6.0,
+          0,
+          "정면"
+        ],
+        [
+          6.5,
+          0,
+          "정면"
+        ],
+        [
+          7.0,
+          0,
+          "정면"
+        ],
+        [
+          7.5,
+          0,
+          "정면"
+        ]
+      ]
+    },
+    "engine": "BLENDER_WORKBENCH",
+    "frames": 192
+  },
+  "seedance_video_ok": true,
+  "quick": false,
+  "warnings": [],
+  "compare": null,
+  "blend": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final\\previz.blend",
+  "compare_prev": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final\\compare_prev.mp4",
+  "sheet_compare_prev": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\previz\\discord_dr2\\gift_combo\\03_previz\\renders\\v9_final\\sheet_compare_prev.jpg",
+  "diff_prev": [
+    "카메라 C1: 카메라·시각 칸이 다름",
+    "그대로인 물체 16개"
+  ]
+}

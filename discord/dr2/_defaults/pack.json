@@ -1,0 +1,28 @@
+{
+  "values": {
+    "outputs": [
+      {
+        "format": "webp",
+        "size": 128,
+        "max_bytes": 2000000000
+      },
+      {
+        "format": "apng",
+        "size": 240,
+        "max_bytes": 2000000000
+      },
+      {
+        "format": "webp",
+        "size": 320,
+        "max_bytes": 2000000000,
+        "legacy_truecolor": true
+      },
+      {
+        "format": "webp",
+        "size": 320,
+        "max_bytes": 2000000000
+      }
+    ]
+  },
+  "note": "Reset 2026-09-22 to the agreed default deliverable set (user request): 128x128 _ic.webp (indexed source, NEAREST resize by default now), 240x240 _ic.png apng (indexed source), 320x320 _tc.webp (legacy_truecolor - 23_global-palette's pre-quantization truecolor pool, always available now regardless of --debug). No last_frame_hold_frames or frame_duration_ms override - both reset to their code defaults (0, and pipeline-computed respectively - frame_duration_ms was never actually read by the current packer, a dead field from an older algorithm). Added 320x320 _ic.webp (2026-09-22, user request)."
+}

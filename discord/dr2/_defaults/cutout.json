@@ -1,0 +1,12 @@
+{
+  "values": {
+    "green_hue_r_margin": 12,
+    "green_hue_b_margin": 8,
+    "median_filter_passes": [
+      3,
+      3
+    ],
+    "alpha_matte_bleed_px": 3
+  },
+  "note": "RECONSTRUCTED after the 2026-09-22 data-loss incident: identical to output/weflab/base/11_cutout/.run/defaults.json's values - both trees trace back to the same palette_swap green-screen origin (see that file's own 'source' note), and output/_missing_fields_2026-09-19.json confirms ksc's 11_cutout items relied on these same field names as stage defaults. High confidence."
+}

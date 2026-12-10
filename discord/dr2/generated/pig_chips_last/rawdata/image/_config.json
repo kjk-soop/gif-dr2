@@ -1,0 +1,20 @@
+{
+ "prompt": "Keep the reference character's face, black hair, big dark-red eyes, pink pig hairpin, proportions and chibi style exactly. Change her outfit to a cute pink pig costume: a soft pink pig-onesie hoodie with a small pig-ear hood, a round pink pig snout nose on her face with two nostrils, and a curly pig tail; she wears no gray hoodie. She sits on the ground with legs in front, holding a yellow-orange potato chip bag in her lap. Full body visible, centered. Flat vivid green chroma-key background (#00FF00), no shadows beyond a small ground shadow, no text. She is happily eating: one hand raised to her mouth holding a potato chip, eyes closed in a blissful smile, cheeks puffed and rosy.",
+ "max_dimension": 768,
+ "api_parameter": {
+  "platform": "byteplus",
+  "model": "dola-seedream-5-0-flash-260915",
+  "reference_image": "output/discord/dr2/00_resource/01_key_frame/stand.png",
+  "additional_reference_images": null,
+  "composition_image": "output/discord/dr2/00_resource/00_previz/pig_chips/work/comp_last.png",
+  "previz_prefix": "The purple block is a placement guide only: put the character from the reference image in exactly that position, size and camera angle; the orange block is the chip bag; the final image contains no purple, orange or grey blocks.",
+  "size": "1024x1024",
+  "output_format": "png",
+  "response_format": null,
+  "watermark": false,
+  "background": null,
+  "optimize_prompt_options": null,
+  "layer_decomposition": null
+ },
+ "note": "pig costume sitting keyframe"
+}

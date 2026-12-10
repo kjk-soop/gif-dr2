@@ -1,0 +1,250 @@
+{
+ "meta": {
+  "title": "gift — 등 뒤에서 선물을 꺼내 활짝 웃으며 내밂 5초",
+  "version": "v3",
+  "from_cuesheet": "02_cuesheet/cuesheet.json",
+  "forbidden_colors": "hero = 살구·회색·검정·분홍 / 최종 배경 = 녹색 크로마 → 녹색·라임 계열도 안 씀(선물 lime ✕ → orange)"
+ },
+ "render": {
+  "width": 640,
+  "height": 640,
+  "fps": 24,
+  "duration": 5,
+  "engine": "WORKBENCH"
+ },
+ "palette": {
+  "hero": "purple",
+  "gift": "orange"
+ },
+ "world": {
+  "floor": true,
+  "set": [
+   {
+    "id": "back_wall",
+    "size": [
+     8,
+     0.1,
+     3
+    ],
+    "pos": [
+     0,
+     2.5,
+     0
+    ]
+   }
+  ]
+ },
+ "objects": [
+  {
+   "id": "hero",
+   "kind": "person",
+   "height": 0.9,
+   "body": "chibi",
+   "facing_marker": false,
+   "keys": [
+    {
+     "t": 0.0,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": 0,
+     "hand_l": [
+      0.06,
+      0.17,
+      0.05
+     ],
+     "hand_r": [
+      -0.06,
+      0.17,
+      0.05
+     ]
+    },
+    {
+     "t": 0.5,
+     "rot": 4
+    },
+    {
+     "t": 1.0,
+     "rot": -4,
+     "hand_l": [
+      0.06,
+      0.17,
+      0.05
+     ],
+     "hand_r": [
+      -0.06,
+      0.17,
+      0.05
+     ]
+    },
+    {
+     "t": 1.5,
+     "rot": 0,
+     "hand_l": [
+      -0.08,
+      0.02,
+      0.17
+     ],
+     "hand_r": [
+      -0.44,
+      0.02,
+      0.17
+     ],
+     "ease": "linear"
+    },
+    {
+     "t": 2.0,
+     "hand_l": [
+      0.18,
+      -0.28,
+      0.24
+     ],
+     "hand_r": [
+      -0.18,
+      -0.28,
+      0.24
+     ],
+     "ease": "out"
+    },
+    {
+     "t": 2.6,
+     "hand_l": [
+      0.18,
+      -0.36,
+      0.28
+     ],
+     "hand_r": [
+      -0.18,
+      -0.36,
+      0.28
+     ],
+     "ease": "out"
+    },
+    {
+     "t": 3.3,
+     "rot": 4
+    },
+    {
+     "t": 4.1,
+     "rot": -4
+    },
+    {
+     "t": 5.0,
+     "rot": 3,
+     "hand_l": [
+      0.18,
+      -0.36,
+      0.28
+     ],
+     "hand_r": [
+      -0.18,
+      -0.36,
+      0.28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gift",
+   "kind": "prop",
+   "shape": "box",
+   "size": [
+    0.24,
+    0.18,
+    0.2
+   ],
+   "follow": {
+    "to": "hero",
+    "offset": [
+     0,
+     -0.36,
+     0.18
+    ],
+    "from": 2.6,
+    "until": 5.0
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "pos": [
+      0,
+      0.19,
+      0.14
+     ]
+    },
+    {
+     "t": 1.0,
+     "pos": [
+      0,
+      0.19,
+      0.14
+     ]
+    },
+    {
+     "t": 1.5,
+     "pos": [
+      -0.26,
+      0.02,
+      0.25
+     ],
+     "ease": "linear"
+    },
+    {
+     "t": 2.0,
+     "pos": [
+      0,
+      -0.28,
+      0.32
+     ],
+     "ease": "out"
+    },
+    {
+     "t": 2.6,
+     "pos": [
+      0,
+      -0.36,
+      0.36
+     ],
+     "ease": "out"
+    }
+   ]
+  }
+ ],
+ "cuts": [
+  {
+   "id": "C1",
+   "start": 0.0,
+   "end": 5.0,
+   "camera": {
+    "move": "정면 고정에 가까운 아주 느린 푸시인 — 끝까지 진행",
+    "target": "hero",
+    "look_offset": [
+     0,
+     0,
+     0.45
+    ],
+    "keys": [
+     {
+      "t": 0.0,
+      "az": 0,
+      "dist": 1.72,
+      "h": 0.5,
+      "lens": 50
+     },
+     {
+      "t": 5.0,
+      "az": 0,
+      "dist": 1.6,
+      "h": 0.5,
+      "lens": 50
+     }
+    ],
+    "ease": "linear",
+    "fixed": false,
+    "horizon_lock": false
+   }
+  }
+ ]
+}

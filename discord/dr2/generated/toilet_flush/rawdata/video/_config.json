@@ -1,0 +1,25 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 toilet_flush v4: keyframe = 01_key_frame/stand.png (user request); prompt unchanged from v3",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: exactly one white toilet with an open lid and a water tank behind the bowl appears beside the girl, together with a small plain white humanoid figure; this single toilet stays at the same spot for the whole clip. She keeps her cute round-eyed smile, grabs the white figure and lifts it over the bowl. Shot 2: she drops the figure headfirst into the same bowl, then pushes down the flush lever on the left side of the water tank with her right hand; water swirls in that bowl and the figure spirals down and disappears. Shot 3: she turns to the camera, closes one eye in a cute wink and keeps the small cat-mouth smile.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie, black dolphin shorts, pink striped socks, always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl and the white figure in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/toilet_flush/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

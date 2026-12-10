@@ -1,0 +1,32 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects, no fluttering of the hood, hair or clothes.",
+  "character_description": "Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes always wide open, small cute cat-mouth smile, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks, faces the camera again after every spin.",
+  "note": "dr2 gift_2_jackbox v3: previz v10 (starts at gift end camera/pose), first frame exactly [Image 1]",
+  "prompt": "[Motion] Continuing from [Image 1]: the girl holds the red gift box out toward the camera, beaming, as the camera pushes in on the box. At 0.7s the lid springs open and a white cartoon glove on a coiled spring pops out, bouncing and wobbling; the camera tilts up to follow it. The glove settles facing the camera, back of the hand toward the lens, only its middle finger raised, flipping off the camera. From about 2.9s she swings the box aside to her left (screen right) with both hands, the glove still flipping off the camera, and the camera tilts up to her face: she squints her eyes into happy crescents and gives a shy, mischievous, bashful smile (besisi) looking at the camera.",
+  "prompt_suffix": "[Character] Choibi-style chibi girl keeps her exact design: huge head, tiny body, short legs, black hair tucked inside a gray hood, big round red eyes, rosy blush cheeks, small pink pig-shaped hairpin on the left, gray hoodie with the hood drawstrings tied into a neat ribbon bow, black dolphin shorts, pink striped socks. [Constraints] EXACT SAME proportions and colours as the reference images for the whole clip. The frame shows ONLY the girl and the jack-in-the-box, as a clean picture. The background is a FLAT, PLAIN, UNIFORM vivid green chroma-key (#00FF00), PERFECTLY CLEAN AND EMPTY from the first frame to the last, even while she smiles. Her hood, hair and clothes hang still and settled; only her body, face and hands move. Absolutely no sparkles, stars, glitter, twinkles or light particles anywhere in the frame, especially around the glove and the box; the green background stays perfectly empty and flat.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/dr2/generated/gift_2_jackbox/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/previz/discord_dr2/gift_2_jackbox/00_input/images/start_frame.png",
+      "output/discord/dr2/00_resource/02_video/base_make/frame/035.png",
+      "output/discord/dr2/00_resource/02_video/base_make/frame/019.png"
+    ],
+    "previz_prefix": "The very first frame of the clip is exactly [Image 1] — identical framing, full-body shot, camera angle, pose, outfit and gift box, pixel for pixel; the clip is the direct continuation of that frame. [Image 2] is the girl from the front and [Image 3] is the same girl from the back. [Video 1] gives camera path, framing, placement and timing ONLY; every visual detail comes from the images. Use this previz video as the reference for composition, camera movement and cut transitions, and match it 1:1. Colour key: the purple figure is the girl from [Image 1], [Image 2] and [Image 3]; the dark purple balls are her hands; the orange block and the orange lid are the same red gift box with the white ribbon from [Image 1], which is a jack-in-the-box; the magenta hand shape is ONE BIG WHITE CARTOON GLOVE — the tall upright magenta bar is its RAISED MIDDLE FINGER, the low rounded bumps on both sides of it are its FOLDED FINGERS, the small bump on its side is its tucked thumb and the wide ring at its base is its white cuff; the yellow column is a coiled metal spring under the glove; the grey floor and wall are placement guides only and the final background is the flat green chroma-key. Keep only their place, facing, size and motion; the final pixels show the real girl, the real red gift box and the real white glove in their true colours and materials. Camera feel: a handheld-free smooth dolly — the camera starts exactly at the framing of [Image 1], then pushes in toward the box, tilts up to follow the glove as it pops out, holds in a close-up on the box and glove, then from about 2.9s tilts up toward her face as the box is swung aside, ending on a close framing of her face; no cut, no shake."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "cutout": {"green_hue_r_margin": 60, "green_hue_b_margin": 60},
+  "note": "hood inner shading is green-tinted (reflected green); default margins 12/8 punched holes. Background is pure green (~30,220,30) so 60/60 is safe."
+}

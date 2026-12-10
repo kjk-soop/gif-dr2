@@ -1,0 +1,465 @@
+{
+  "spec": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\discord\\dr2\\00_resource\\00_previz\\girl_4dir\\work\\spec.json",
+  "out": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\discord\\dr2\\00_resource\\00_previz\\girl_4dir\\work",
+  "video": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\discord\\dr2\\00_resource\\00_previz\\girl_4dir\\review\\previz.mp4",
+  "info": {
+    "file": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\discord\\dr2\\00_resource\\00_previz\\girl_4dir\\review\\previz.mp4",
+    "duration": 4.0,
+    "width": 1024,
+    "height": 1024,
+    "fps": 24.0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_transfer": "",
+    "color_primaries": "",
+    "hdr": false,
+    "rotation": 0,
+    "has_audio": false,
+    "audio_codec": null,
+    "size_bytes": 134344
+  },
+  "qc": {
+    "cuts": {
+      "C1": {
+        "objects": {
+          "down": {
+            "max_screen_pct": 4.5,
+            "visible_frames": 33,
+            "clipped_frames": 0,
+            "checked": 33,
+            "min_cam_dist_m": 7.02
+          },
+          "right": {
+            "max_screen_pct": 4.4,
+            "visible_frames": 33,
+            "clipped_frames": 0,
+            "checked": 33,
+            "min_cam_dist_m": 6.99
+          },
+          "up": {
+            "max_screen_pct": 7.2,
+            "visible_frames": 33,
+            "clipped_frames": 0,
+            "checked": 33,
+            "min_cam_dist_m": 5.37
+          },
+          "left": {
+            "max_screen_pct": 7.4,
+            "visible_frames": 33,
+            "clipped_frames": 0,
+            "checked": 33,
+            "min_cam_dist_m": 5.3
+          }
+        },
+        "camera_mode": "fixed"
+      }
+    },
+    "objects": {
+      "down": {
+        "kind": "person",
+        "color": "down",
+        "facing_marker": "both",
+        "world_track": [
+          [
+            0.0,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            0.5,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            1.0,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            1.5,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            2.0,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            2.5,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            3.0,
+            -0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            3.5,
+            -0.57,
+            0.9938,
+            0.0
+          ]
+        ]
+      },
+      "right": {
+        "kind": "person",
+        "color": "right",
+        "facing_marker": "both",
+        "world_track": [
+          [
+            0.0,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            0.5,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            1.0,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            1.5,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            2.0,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            2.5,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            3.0,
+            0.57,
+            0.9938,
+            0.0
+          ],
+          [
+            3.5,
+            0.57,
+            0.9938,
+            0.0
+          ]
+        ]
+      },
+      "up": {
+        "kind": "person",
+        "color": "up",
+        "facing_marker": "both",
+        "world_track": [
+          [
+            0.0,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            0.5,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            1.0,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            1.5,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            2.0,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            2.5,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            3.0,
+            -0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            3.5,
+            -0.57,
+            -0.9938,
+            0.0
+          ]
+        ]
+      },
+      "left": {
+        "kind": "person",
+        "color": "left",
+        "facing_marker": "both",
+        "world_track": [
+          [
+            0.0,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            0.5,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            1.0,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            1.5,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            2.0,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            2.5,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            3.0,
+            0.57,
+            -0.9938,
+            0.0
+          ],
+          [
+            3.5,
+            0.57,
+            -0.9938,
+            0.0
+          ]
+        ]
+      }
+    },
+    "warnings": [],
+    "facing_marker": [
+      "down",
+      "right",
+      "up",
+      "left"
+    ],
+    "facing_to_lens": {
+      "down": [
+        [
+          0.0,
+          5,
+          "왼쪽"
+        ],
+        [
+          0.5,
+          5,
+          "왼쪽"
+        ],
+        [
+          1.0,
+          5,
+          "왼쪽"
+        ],
+        [
+          1.5,
+          5,
+          "왼쪽"
+        ],
+        [
+          2.0,
+          5,
+          "왼쪽"
+        ],
+        [
+          2.5,
+          5,
+          "왼쪽"
+        ],
+        [
+          3.0,
+          5,
+          "왼쪽"
+        ],
+        [
+          3.5,
+          5,
+          "왼쪽"
+        ]
+      ],
+      "right": [
+        [
+          0.0,
+          95,
+          "오른쪽"
+        ],
+        [
+          0.5,
+          95,
+          "오른쪽"
+        ],
+        [
+          1.0,
+          95,
+          "오른쪽"
+        ],
+        [
+          1.5,
+          95,
+          "오른쪽"
+        ],
+        [
+          2.0,
+          95,
+          "오른쪽"
+        ],
+        [
+          2.5,
+          95,
+          "오른쪽"
+        ],
+        [
+          3.0,
+          95,
+          "오른쪽"
+        ],
+        [
+          3.5,
+          95,
+          "오른쪽"
+        ]
+      ],
+      "up": [
+        [
+          0.0,
+          173,
+          "왼쪽"
+        ],
+        [
+          0.5,
+          173,
+          "왼쪽"
+        ],
+        [
+          1.0,
+          173,
+          "왼쪽"
+        ],
+        [
+          1.5,
+          173,
+          "왼쪽"
+        ],
+        [
+          2.0,
+          173,
+          "왼쪽"
+        ],
+        [
+          2.5,
+          173,
+          "왼쪽"
+        ],
+        [
+          3.0,
+          173,
+          "왼쪽"
+        ],
+        [
+          3.5,
+          173,
+          "왼쪽"
+        ]
+      ],
+      "left": [
+        [
+          0.0,
+          83,
+          "왼쪽"
+        ],
+        [
+          0.5,
+          83,
+          "왼쪽"
+        ],
+        [
+          1.0,
+          83,
+          "왼쪽"
+        ],
+        [
+          1.5,
+          83,
+          "왼쪽"
+        ],
+        [
+          2.0,
+          83,
+          "왼쪽"
+        ],
+        [
+          2.5,
+          83,
+          "왼쪽"
+        ],
+        [
+          3.0,
+          83,
+          "왼쪽"
+        ],
+        [
+          3.5,
+          83,
+          "왼쪽"
+        ]
+      ]
+    },
+    "engine": "BLENDER_WORKBENCH",
+    "frames": 96
+  },
+  "seedance_video_ok": true,
+  "quick": false,
+  "warnings": [],
+  "compare": null,
+  "blend": "H:\\02_Workspace\\40_WSL\\kjk-comfyUI\\output\\discord\\dr2\\00_resource\\00_previz\\girl_4dir\\work\\previz.blend",
+  "diff_prev": []
+}

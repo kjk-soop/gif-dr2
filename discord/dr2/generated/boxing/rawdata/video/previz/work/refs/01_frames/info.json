@@ -1,0 +1,16 @@
+{
+  "file": "/mnt/h/02_Workspace/40_WSL/kjk-comfyUI/output/previz/discord_dr2/boxing/00_input/video/boxing_orig.mp4",
+  "duration": 5.042,
+  "width": 960,
+  "height": 960,
+  "fps": 24.0,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "color_transfer": "",
+  "color_primaries": "",
+  "hdr": false,
+  "rotation": 0,
+  "has_audio": false,
+  "audio_codec": null,
+  "size_bytes": 3958015
+}

@@ -1,0 +1,17 @@
+{
+  "border_only_background": true,
+  "protect_colors": [
+    [
+      82,
+      98,
+      72
+    ],
+    [
+      96,
+      102,
+      74
+    ]
+  ],
+  "protect_colors_delta_e": 6,
+  "note": "frog-silhouette print (~RGB 82,98,72 / 96,102,74, dE~10 from key 67,107,76) and hood are dark green near the key color; border_only keeps enclosed areas, protect_colors keeps the chest print that touches the frame bottom. | NOTE: this item is built by palette_first.py in this folder (crop 15/15/30, palette before cutout, fringe cleanup); run it instead of the normal 12->24 chain, then 90_pack --force."
+}

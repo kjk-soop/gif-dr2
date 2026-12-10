@@ -1,0 +1,20 @@
+{
+  "meta": {"title": "gift", "input": "instruction (원본 영상 없음 — 사용자 지시로 작성)",
+           "instruction": "5초, 480p. 활짝 웃으면서 등 뒤에서 선물을 꺼내는 모션.",
+           "aspect": "1:1", "duration": 5, "fps": 24,
+           "images": [{"file": "00_input/images/front.png", "for": "hero", "color": "purple"},
+                      {"file": "00_input/images/back.png", "for": "hero", "color": "purple"}],
+           "forbidden_colors": "hero = 살구 피부·회색 후드·검정 반바지·분홍 양말·검정 머리 → 살구·회색·검정·분홍 계열은 더미에 안 씀",
+           "subjects": [{"id": "hero", "kind": "person", "height_m": 0.9, "body": "chibi", "color": "purple"},
+                        {"id": "gift", "kind": "prop", "size_m": [0.18, 0.14, 0.14], "color": "lime", "note": "포장된 선물 상자"}]},
+  "cuts": [{"id": "C01", "start": 0.0, "end": 5.0, "shot": "FS→MS",
+    "camera": {"move": "정면, 아주 느린 푸시인", "mount": "삼각대·고정", "intent": "선물을 내미는 순간을 정면으로"},
+    "blocking": [{"id": "hero", "pose": "제자리, 두 손을 등 뒤로 → 선물을 몸 옆으로 돌려 앞으로 → 렌즈 쪽으로 내밂", "facing": "내내 렌즈 정면",
+      "body_language": [
+        {"t": "0.0~1.0초", "what": "두 손을 등 뒤에 숨기고 몸을 살짝 좌우로 흔듦, 장난스럽게 렌즈를 보며 입을 다문 미소"},
+        {"t": "1.0~2.0초", "what": "몸 오른쪽(화면 왼쪽)으로 선물을 휙 돌려 꺼내며 앞으로, 눈이 커지며 활짝 웃기 시작"},
+        {"t": "2.0~2.6초", "what": "두 손으로 선물을 렌즈 쪽으로 쭉 내밂, 입을 크게 벌려 활짝 웃음"},
+        {"t": "2.6~5.0초", "what": "선물을 내민 채 몸을 살짝 좌우로 흔들며 계속 활짝 웃음, 눈은 반달"}]}],
+    "to_text": ["활짝 웃는 표정(입 크게, 눈 반달)", "선물 상자는 리본 달린 포장 상자"]}],
+  "unknowns": ["원본 영상 없음 — 타이밍은 지시 기반 작성", "선물 색·포장 디자인 미지정"]
+}

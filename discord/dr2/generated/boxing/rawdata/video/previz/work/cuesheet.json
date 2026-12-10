@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "boxing", "input": "video", "source": "00_input/video/boxing_orig.mp4",
+    "aspect": "1:1", "duration": 5, "fps": 24,
+    "images": [{"file": "00_input/images/fight.png", "for": "hero", "color": "purple"}],
+    "text_changes": [], "user_changes": [],
+    "forbidden_colors": "hero = 살구색 피부·회색 후드·검정 반바지·분홍 양말·빨강 글러브 / 큰 배경 = (원본은 녹색 크로마, 이번엔 회색 세트로 바꿈 — 녹색 불필요) → 더미에 살구·회색·검정·분홍·빨강 계열은 쓰지 않음",
+    "subjects": [{"id": "hero", "kind": "person", "height_m": 0.9, "color": "purple", "note": "치비 비율은 사진이 담당. 키 0.9m"}]
+  },
+  "cuts": [{
+    "id": "C01", "start": 0.0, "end": 5.0, "shot": "MS→CU",
+    "camera": {"move": "푸시인(0~1.7초 크게 접근, 이후 아주 느리게 계속)", "mount": "삼각대·고정에 가까움(뚜렷한 흔들림 없음)",
+               "direction": "정면에서 가까이", "speed": "빠름→느림", "arrive": "1.7초 클로즈업 도착 뒤 끝까지 아주 느리게", "intent": "가드 자세에서 다가와 정면 펀치"},
+    "blocking": [{"id": "hero", "from": "전신이 화면 85%", "to": "가슴 위가 화면을 채움", "pose": "복싱 가드로 제자리 뜀 → 정면 펀치",
+      "facing": "내내 렌즈 쪽 20° 안, 펀치마다 몸이 좌우로 12° 정도 틀림",
+      "body_language": [
+        {"t": "0.0~1.5초", "what": "두 발로 작게 통통 뜀, 무게는 발마다 번갈아 옮김, 두 주먹을 턱 높이로 든 가드, 고개를 약간 숙이고 렌즈를 노려봄, 입은 작게 웃다가 점점 이를 악묾 · 리듬: 빠르고 짧게"},
+        {"t": "1.5~5.0초", "what": "가드를 유지하며 좌우 주먹을 번갈아 렌즈 쪽으로 힘껏 내지름, 펀치마다 상체가 반대쪽으로 비틀림, 눈썹을 찌푸리고 이를 악묾 · 리듬: 빠르고 반복적"}]}],
+    "to_text": ["빨간 복싱 글러브 두 주먹", "이를 악문 힘든 표정", "작게 통통 뛰는 발"],
+    "evidence": "01_frames/cuts_full"
+  }],
+  "unknowns": ["소리 없음", "렌즈 mm 확인 불가"]
+}
