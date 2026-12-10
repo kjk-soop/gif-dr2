@@ -12,7 +12,7 @@
 | 파일 | 용도 |
 |---|---|
 | `128_ic.webp` | 이모지용 |
-| `240_ic.png` | 디스코드 스티커용 (APNG) |
+| `240_ic.png` | 디스코드 스티커용 (APNG). 512 KB를 넘으면 프레임을 버리는 대신 8 px씩(240, 232, …) 줄이며, 파일명의 크기는 실제 크기 |
 | `320_ic.webp` | 원본 사이즈 ic |
 | `320_tc.webp` | 원본 사이즈 tc |
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | [base_make](discord/dr2/pack/base_make) | <a href="discord/dr2/pack/base_make"><img src="discord/dr2/pack/base_make/base_make_007-241_235_0.021_320_ic.webp" width="160" alt="base_make base_make_007-241_235_0.021_320_ic.webp"></a> | <a href="discord/dr2/pack/base_make"><img src="discord/dr2/pack/base_make/base_make_007-241_235_0.052_320_tc.webp" width="160" alt="base_make base_make_007-241_235_0.052_320_tc.webp"></a> |
 | [bat_threat](discord/dr2/pack/bat_threat) | <a href="discord/dr2/pack/bat_threat"><img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_ic.webp" width="160" alt="bat_threat bat_threat_078-114_37_0.052_320_ic.webp"></a> | <a href="discord/dr2/pack/bat_threat"><img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_tc.webp" width="160" alt="bat_threat bat_threat_078-114_37_0.052_320_tc.webp"></a> |
-| [boxing](discord/dr2/pack/boxing) | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.052_320_ic.webp" width="160" alt="boxing boxing_039-071_33_0.052_320_ic.webp"></a> | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.052_320_tc.webp" width="160" alt="boxing boxing_039-071_33_0.052_320_tc.webp"></a> |
+| [boxing](discord/dr2/pack/boxing) | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.041_320_ic.webp" width="160" alt="boxing boxing_039-071_33_0.041_320_ic.webp"></a> | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.041_320_tc.webp" width="160" alt="boxing boxing_039-071_33_0.041_320_tc.webp"></a> |
 | [gift_mf](discord/dr2/pack/gift_mf) | <a href="discord/dr2/pack/gift_mf"><img src="discord/dr2/pack/gift_mf/gift_mf_clip_193_0.041_320_ic.webp" width="160" alt="gift_mf gift_mf_clip_193_0.041_320_ic.webp"></a> | <a href="discord/dr2/pack/gift_mf"><img src="discord/dr2/pack/gift_mf/gift_mf_clip_193_0.041_320_tc.webp" width="160" alt="gift_mf gift_mf_clip_193_0.041_320_tc.webp"></a> |
 | [pig_chips](discord/dr2/pack/pig_chips) | <a href="discord/dr2/pack/pig_chips"><img src="discord/dr2/pack/pig_chips/pig_chips_006-161_156_0.032_320_ic.webp" width="160" alt="pig_chips pig_chips_006-161_156_0.032_320_ic.webp"></a> | <a href="discord/dr2/pack/pig_chips"><img src="discord/dr2/pack/pig_chips/pig_chips_006-161_156_0.052_320_tc.webp" width="160" alt="pig_chips pig_chips_006-161_156_0.052_320_tc.webp"></a> |
 | [sleepwear_goodnight](discord/dr2/pack/sleepwear_goodnight) | <a href="discord/dr2/pack/sleepwear_goodnight"><img src="discord/dr2/pack/sleepwear_goodnight/sleepwear_goodnight_043-193_151_0.033_320_ic.webp" width="160" alt="sleepwear_goodnight sleepwear_goodnight_043-193_151_0.033_320_ic.webp"></a> | <a href="discord/dr2/pack/sleepwear_goodnight"><img src="discord/dr2/pack/sleepwear_goodnight/sleepwear_goodnight_043-193_151_0.052_320_tc.webp" width="160" alt="sleepwear_goodnight sleepwear_goodnight_043-193_151_0.052_320_tc.webp"></a> |
