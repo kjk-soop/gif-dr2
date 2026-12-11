@@ -39,8 +39,6 @@
 </tr>
 </table>
 
-예시: <code>bat_threat</code>
-
 </div>
 
 ### 라이선스 및 저작권
