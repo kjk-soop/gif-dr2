@@ -5,16 +5,16 @@
 ### 색상 방식
 | 방식 | 설명 |
 |---|---|
-| **ic** (indexed color) | 용량 작음, 화질 낮음. 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량임 |
-| **tc** (true color) | 용량 큼, 화질 높음. 양자화 전 원본 색상을 그대로 쓰는 방식임 |
+| **ic**<br>(indexed color) | 용량 작음, 화질 낮음. 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량 |
+| **tc**<br>(true color) | 용량 큼, 화질 높음. 양자화 전 원본 색상을 그대로 쓰는 방식 |
 
 ### 파일 종류
 | 파일 | 용도 |
 |---|---|
-| `128_ic.webp` | 이모지용임 |
+| `128_ic.webp` | 이모지용 |
 | `240_ic.png` | 디스코드 스티커용 (APNG). (512 KB 제한) |
-| `320_ic.webp` | 원본 사이즈 ic임 |
-| `320_tc.webp` | 원본 사이즈 tc임 |
+| `320_ic.webp` | 원본 사이즈 ic |
+| `320_tc.webp` | 원본 사이즈 tc |
 
 ### 파일명
 ```
@@ -23,19 +23,21 @@
 ```
 | 항목 | 예 | 뜻 |
 |---|---|---|
-| 이름 | `apologize` | 포즈 이름임 |
-| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간임 |
-| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수임 (ic와 tc는 서로 다를 수 있음) |
-| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초)임. 0.087 = 87ms |
-| 이미지 크기 | `320` | px임 |
+| 이름 | `apologize` | 포즈 이름 |
+| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간 |
+| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수 (ic와 tc는 서로 다를 수 있음) |
+| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초) |
+| 이미지 크기 | `320` | 이미지 크기(px) |
 | 색상 방식 | `ic` / `tc` | 위 표 참고 |
 
-폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값임.
+폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
 ## discord/dr2
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-dr2%2Ftree%2Fmaster%2Fdiscord%2Fdr2%2Fpack)
+
 |   |   |   |
 |---|---|---|
-| <a href="discord/dr2/pack/base_make"><img src="discord/dr2/pack/base_make/base_make_001-241_241_0.041_320_ic.webp" width="160" alt="base_make"></a> | <a href="discord/dr2/pack/bat_threat"><img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_ic.webp" width="160" alt="bat_threat"></a> | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.041_320_ic.webp" width="160" alt="boxing"></a> |
+| <a href="discord/dr2/pack/base_make"><img src="discord/dr2/pack/base_make/base_make_007-241_235_0.041_320_ic.webp" width="160" alt="base_make"></a> | <a href="discord/dr2/pack/bat_threat"><img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_ic.webp" width="160" alt="bat_threat"></a> | <a href="discord/dr2/pack/boxing"><img src="discord/dr2/pack/boxing/boxing_039-071_33_0.041_320_ic.webp" width="160" alt="boxing"></a> |
 | <a href="discord/dr2/pack/gift_mf"><img src="discord/dr2/pack/gift_mf/gift_mf_clip_193_0.041_320_ic.webp" width="160" alt="gift_mf"></a> | <a href="discord/dr2/pack/pig_chips"><img src="discord/dr2/pack/pig_chips/pig_chips_006-161_156_0.032_320_ic.webp" width="160" alt="pig_chips"></a> | <a href="discord/dr2/pack/sleepwear_goodnight"><img src="discord/dr2/pack/sleepwear_goodnight/sleepwear_goodnight_043-193_151_0.033_320_ic.webp" width="160" alt="sleepwear_goodnight"></a> |
 | <a href="discord/dr2/pack/tantrum"><img src="discord/dr2/pack/tantrum/tantrum_051-173_123_0.041_320_ic.webp" width="160" alt="tantrum"></a> | <a href="discord/dr2/pack/toilet_flush"><img src="discord/dr2/pack/toilet_flush/toilet_flush_004-121_118_0.042_320_ic.webp" width="160" alt="toilet_flush"></a> | <a href="discord/dr2/pack/toilet_plunger"><img src="discord/dr2/pack/toilet_plunger/toilet_plunger_044-121_78_0.052_320_ic.webp" width="160" alt="toilet_plunger"></a> |

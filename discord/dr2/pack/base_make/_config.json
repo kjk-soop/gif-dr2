@@ -22,8 +22,8 @@
       "max_bytes": 2000000000
     }
   ],
-  "max_total_ms": 100000000,
-  "note": "no time cap, real-time playback speed 1.0",
+  "max_total_ms": null,
+  "note": "no time cap (max_total_ms null), real-time playback speed 1.0; frames 7-241",
   "playback_speed": 1.0,
   "last_frame_hold_frames": 0,
   "keep_aspect": false,

@@ -1,7 +1,7 @@
 {
   "range": [
-    1,
+    7,
     241
   ],
-  "note": "no limits: full range 1-241, no size/time cap (user request 2026-12-11)"
+  "note": "frames 7-241 (previous range kept); only the time cap is lifted (user request 2026-12-11)"
 }
