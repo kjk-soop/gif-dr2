@@ -24,12 +24,11 @@
 
 <div align="center">
 
-| 파일 | 용도 |
-|:---:|:---:|
-| `128_ic.webp` | 이모지용 |
-| `xxx_ic.png` | 디스코드 스티커용<br>(apng 방식, 512 KB 제한) |
-| `320_ic.webp` | 기본 사이즈 ic |
-| `320_tc.webp` | 기본 사이즈 tc |
+| 파일 | <img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_128_ic.webp" width="120" alt="128_ic.webp"><br>`128_ic.webp` | <img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_240_ic.png" width="120" alt="xxx_ic.png"><br>`xxx_ic.png` | <img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_ic.webp" width="120" alt="320_ic.webp"><br>`320_ic.webp` | <img src="discord/dr2/pack/bat_threat/bat_threat_078-114_37_0.052_320_tc.webp" width="120" alt="320_tc.webp"><br>`320_tc.webp` |
+|:---:|:---:|:---:|:---:|:---:|
+| 용도 | 이모지용 | 디스코드 스티커용<br>(apng 방식, 512 KB 제한) | 기본 사이즈 ic | 기본 사이즈 tc |
+
+예시: `bat_threat`
 
 </div>
 
