@@ -1,0 +1,19 @@
+{
+  "prompt": "참조 이미지의 치비 소녀가 넓은 소매의 하얀 한국 전통 귀신 소복을 입고 긴 검은 머리를 풀어 내린 채 정면을 보고 서 있는 전신 포즈. 원래 치비 비율, 얼굴, 크고 둥근 빨간 눈, 발그레한 볼, 작고 귀여운 미소, 머리 위의 작은 분홍 돼지 머리핀을 그대로 유지한다. 양옆에 작게 빛나는 연파란색 한국 도깨비불 두 개가 부드럽게 떠 있다. 화면 끝까지 평평한 단색 초록 크로마키 배경, 중앙 배치, 적당한 여백.",
+  "reference_image_note": "base_make/rawdata/image/base.png를 참조로 하얀 귀신 소복과 파란 도깨비불을 입힌 베이스 이미지",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-dr2/discord/dr2/generated/base_make/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1.5K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "dr2 ring_well 베이스 이미지: 하얀 귀신 소복과 파란 도깨비불 치비 소녀"
+}

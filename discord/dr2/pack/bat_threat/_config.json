@@ -30,5 +30,13 @@
   "tc_frame_ms": 52,
   "last_frame_hold_frames": 0,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "bat_threat",
+  "clip": {
+    "range": [
+      78,
+      114
+    ],
+    "note": "dr2 bat_threat: frames 78 to 114"
+  }
 }

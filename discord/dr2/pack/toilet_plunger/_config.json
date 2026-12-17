@@ -30,5 +30,13 @@
   "ic_frame_ms": 52,
   "tc_frame_ms": 52,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "toilet_plunger",
+  "clip": {
+    "range": [
+      44,
+      121
+    ],
+    "note": "dr2 toilet_plunger: frame 44 to the last frame (121)"
+  }
 }

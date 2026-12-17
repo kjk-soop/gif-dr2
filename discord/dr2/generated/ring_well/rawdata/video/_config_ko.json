@@ -1,0 +1,28 @@
+{
+  "prompt": "[모션] 1. 이끼 낀 오래된 돌 우물이 완전히 비어 있으며, 귀신 소녀와 긴 검은 머리카락 전체가 우물 안쪽에 완전히 숨어 있다. 옆에는 작은 연파란색 도깨비불 두 개가 떠 있다. 2. 양손으로 앞쪽 돌 테두리를 짚고 머리 윗부분 반(눈과 이마)만 테두리 위로 살짝 내민다. 고개는 정면을 유지한 채 눈으로만 좌우를 살핀다. 3. 우물 벽 안으로 완전히 들어가도록 우물 속으로 다시 쏙 숨는다. 4. 파란빛의 창백한 얼굴에 눈 주위의 검은 다크서클, 이마에서 만화풍 빨간 피가 흐르는 모습으로 갑자기 위로 훅 튀어나오며 카메라 렌즈 코앞까지 아주 크게 다가와 양손을 들고 시청자를 깜짝 놀래킨다. 5. 돌 우물 안으로 깔끔하게 물러나 머리·어깨와 테두리에 올린 양손만 우물 위로 보이도록 우물 안쪽에 딱 맞게 자리 잡고, 다시 원래의 발그레한 얼굴로 돌아와 눈을 반달 모양으로 접으며 귀엽고 장난스런 미소를 짓는다.",
+  "prompt_suffix": "[캐릭터] [Image 1]의 치비 소녀가 비율, 넓은 소매의 하얀 한국 전통 소복, 긴 검은 머리, 큰 빨간 눈, 발그레한 볼, 분홍 돼지 머리핀, 작은 연파란색 도깨비불 두 개를 그대로 유지한다. [제약] 화면에는 캐릭터 한 명만 나오고, 자막·워터마크 없이, 평평하고 균일한 초록 크로마키 배경(#00FF00)을 유지하며, 반짝이·별·글리터 효과를 절대 넣지 않는다.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/gif-dr2/discord/dr2/generated/ring_well/rawdata/image/base.png",
+    "last_frame": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/gif-dr2/discord/dr2/generated/ring_well/rawdata/image/base.png"
+    ],
+    "previz_prefix": "[Image 1]은 하얀 한국 소복과 긴 검은 머리, 분홍 돼지 핀, 빛나는 연파란색 도깨비불을 가진 치비 귀신 소녀다. [Video 1]은 구도·배치·타이밍만 제공하며 모든 시각 요소는 [Image 1]에서 가져온다. 색 키: 보라색 덩어리는 [Image 1]의 소녀 자신이며(클로즈업에서도 절대 배경 면이 아님), 짙은 보라색 공은 소녀의 양손, 노란 원기둥은 이끼 낀 오래된 회색 돌 우물, 회색 바닥과 벽은 배치 가이드일 뿐 최종 배경은 평평한 초록 크로마키다. 최종 픽셀에는 실제 치비 귀신 소녀, 돌 우물, 떠 있는 작은 연파란색 도깨비불 두 개만 나타난다.",
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": true,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "dr2 ring_well v2: 프리비즈 v9 (640x640, 5초) + 하얀 소복·파란 도깨비불 base.png, 공포-장난 반전 놀래키기"
+}

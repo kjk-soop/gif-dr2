@@ -1,0 +1,20 @@
+{
+  "prompt": "Full-body standing pose of the reference chibi girl dressed as a traditional Korean ghost in a plain white hanbok sobok robe with wide flowing sleeves and long loose black hair, facing forward. Keep her exact chibi proportions, face, big round red eyes, rosy blush cheeks, small cute smile, and the small pink pig-shaped hairpin on her hair. Two small glowing pale-blue Korean ghost fire wisps (dokkaebibul) float gently beside her on both sides. Plain flat solid green chroma-key background edge to edge, centered with a small margin.",
+  "prompt_suffix": "",
+  "prompt_sent": "Full-body standing pose of the reference chibi girl dressed as a traditional Korean ghost in a plain white hanbok sobok robe with wide flowing sleeves and long loose black hair, facing forward. Keep her exact chibi proportions, face, big round red eyes, rosy blush cheeks, small cute smile, and the small pink pig-shaped hairpin on her hair. Two small glowing pale-blue Korean ghost fire wisps (dokkaebibul) float gently beside her on both sides. Plain flat solid green chroma-key background edge to edge, centered with a small margin.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/gif-dr2/discord/dr2/generated/base_make/rawdata/image/base.png",
+    "additional_reference_images": null,
+    "size": "1.5K",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "dr2 ring_well base image: chibi girl in white ghost sobok with blue dokkaebibul",
+  "created_at": "2026-12-17T14:03:08"
+}

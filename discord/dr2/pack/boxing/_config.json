@@ -27,5 +27,13 @@
   "note": "no time cap, real-time speed, no last-frame hold",
   "last_frame_hold_frames": 0,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "boxing",
+  "clip": {
+    "range": [
+      39,
+      71
+    ],
+    "note": "dr2 boxing: frames 39 to 71"
+  }
 }

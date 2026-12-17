@@ -1,0 +1,30 @@
+{
+  "prompt": "[Motion] 0.0s to 1.15s: gripping the front rim of an old mossy stone well, the ghost girl peeks halfway up facing straight forward and glances left and right with her eyes only (without turning her head) while two small pale-blue ghost fire wisps float beside the well. 1.15s to 1.85s: she ducks back down out of sight inside the well. 1.85s to 2.35s: she stays hidden down inside the well in brief suspense for half a second, only her hands gripping the rim. 2.35s to 4.05s: she suddenly bursts straight up and lunges right toward the camera with both hands raised beside her face, wide eyes and a playful boo expression to startle the viewer, wiggling slightly in place. 4.05s to 5.0s: she pulls smoothly back behind the rim, resting both hands on the stone edge with happy crescent eyes and a cute mischievous smile at the camera.",
+  "prompt_suffix": "[Character] Chibi girl from [Image 1] keeps her exact proportions, white Korean hanbok sobok with wide sleeves, long black hair, big red eyes, rosy cheeks, pink pig hairpin, and two small pale-blue dokkaebibul wisps. [Constraints] Keep only a single character in the frame, subtitle-free, no watermark, flat uniform green chroma-key background (#00FF00), and no sparkles, stars or glitter.",
+  "prompt_sent": "[Image 1] is the chibi ghost girl in a white Korean sobok with long black hair, pink pig hairpin, and glowing pale-blue dokkaebibul ghost fire wisps. [Video 1] gives framing, placement and timing ONLY; every visual detail comes from [Image 1]. Colour key: the purple figure is the girl herself from [Image 1] (never a background surface, even in close-up); the dark purple balls are her hands; the yellow cylinder is an old mossy grey stone well; the grey floor and wall are placement guides only and the final background is the flat solid green chroma-key. Final pixels show only the real chibi ghost girl, the stone well, and two small floating pale-blue ghost fire wisps, with zero purple, yellow or grey blocks. Camera feel: locked-off static camera — the frame, angle, height and horizon never move; no push-in, no pan, no shake. [Motion] Fixed shot, the camera does not move. 0.0s to 1.15s: gripping the front rim of an old mossy stone well, the ghost girl peeks halfway up facing straight forward and glances left and right with her eyes only (without turning her head) while two small pale-blue ghost fire wisps float beside the well. 1.15s to 1.85s: she ducks back down out of sight inside the well. 1.85s to 2.35s: she stays hidden down inside the well in brief suspense for half a second, only her hands gripping the rim. 2.35s to 4.05s: she suddenly bursts straight up and lunges right toward the camera with both hands raised beside her face, wide eyes and a playful boo expression to startle the viewer, wiggling slightly in place. 4.05s to 5.0s: she pulls smoothly back behind the rim, resting both hands on the stone edge with happy crescent eyes and a cute mischievous smile at the camera. [Character] Chibi girl from [Image 1] keeps her exact proportions, white Korean hanbok sobok with wide sleeves, long black hair, big red eyes, rosy cheeks, pink pig hairpin, and two small pale-blue dokkaebibul wisps. [Constraints] Keep only a single character in the frame, subtitle-free, no watermark, flat uniform green chroma-key background (#00FF00), and no sparkles, stars or glitter.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/gif-dr2/discord/dr2/generated/ring_well/rawdata/image/base.png",
+    "last_frame": null,
+    "reference_video": "previz",
+    "reference_images": [
+      "output/gif-dr2/discord/dr2/generated/ring_well/rawdata/image/base.png"
+    ],
+    "previz_prefix": "[Image 1] is the chibi ghost girl in a white Korean sobok with long black hair, pink pig hairpin, and glowing pale-blue dokkaebibul ghost fire wisps. [Video 1] gives framing, placement and timing ONLY; every visual detail comes from [Image 1]. Colour key: the purple figure is the girl herself from [Image 1] (never a background surface, even in close-up); the dark purple balls are her hands; the yellow cylinder is an old mossy grey stone well; the grey floor and wall are placement guides only and the final background is the flat solid green chroma-key. Final pixels show only the real chibi ghost girl, the stone well, and two small floating pale-blue ghost fire wisps, with zero purple, yellow or grey blocks. Camera feel: locked-off static camera — the frame, angle, height and horizon never move; no push-in, no pan, no shake.",
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "dr2 ring_well v1: previz v3 (640x640, 5s) + ghost sobok & blue dokkaebibul base.png",
+  "created_at": "2026-12-17T14:23:27"
+}

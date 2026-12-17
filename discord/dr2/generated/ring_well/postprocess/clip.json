@@ -1,0 +1,9 @@
+{
+  "range": [1, 121],
+  "repeats": [
+    {"range": [1, 3], "count": 3, "pingpong": true, "hold_ends": true},
+    {"range": [60, 62], "count": 3, "pingpong": true, "hold_ends": true},
+    {"range": [108, 121], "count": 2, "pingpong": true, "hold_ends": true}
+  ],
+  "note": "dr2 ring_well: 양끝 유지(123321123) 방식 — 1~3(3회), 60~62(3회), 108~121(2회) -> 총 173프레임"
+}

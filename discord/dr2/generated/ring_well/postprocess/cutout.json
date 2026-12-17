@@ -1,0 +1,12 @@
+{
+  "green_hue_r_margin": 8,
+  "green_hue_b_margin": 5,
+  "protect_mask": "output/gif-dr2/discord/dr2/generated/ring_well/postprocess/well_mask.png",
+  "art_max_delta_e": 15.0,
+  "edge_decontaminate": {
+    "channels": ["g"],
+    "margin": 4,
+    "dark_max_g": 110
+  },
+  "note": "dr2 ring_well: static well_mask + art_max_delta_e=22 restores all interior face/character art while aggressive 8/5 green margins & edge_decontaminate strip all outer & hair-gap chroma-key"
+}

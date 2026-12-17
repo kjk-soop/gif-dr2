@@ -1,0 +1,66 @@
+{
+  "outputs": [
+    {
+      "format": "webp",
+      "size": 128,
+      "max_bytes": 2000000000
+    },
+    {
+      "format": "apng",
+      "size": 240,
+      "max_bytes": 2000000000
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 2000000000,
+      "legacy_truecolor": true
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 2000000000
+    }
+  ],
+  "source_pose": "ring_well",
+  "clip": {
+    "range": [
+      1,
+      121
+    ],
+    "repeats": [
+      {
+        "range": [
+          1,
+          3
+        ],
+        "count": 10,
+        "pingpong": true,
+        "hold_ends": true
+      },
+      {
+        "range": [
+          60,
+          62
+        ],
+        "count": 3,
+        "pingpong": true,
+        "hold_ends": true
+      },
+      {
+        "range": [
+          108,
+          121
+        ],
+        "count": 2,
+        "pingpong": true,
+        "hold_ends": true
+      }
+    ]
+  },
+  "last_frame_hold_frames": 0,
+  "playback_speed": 0.7,
+  "max_total_ms": null,
+  "keep_aspect": false,
+  "hstack": 1
+}

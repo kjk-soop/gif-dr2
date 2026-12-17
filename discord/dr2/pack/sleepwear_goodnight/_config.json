@@ -29,5 +29,13 @@
   "ic_frame_ms": 33,
   "tc_frame_ms": 52,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "sleepwear_goodnight",
+  "clip": {
+    "range": [
+      43,
+      193
+    ],
+    "note": "dr2 sleepwear_goodnight: frame 43 to the last frame (193) (user request)"
+  }
 }

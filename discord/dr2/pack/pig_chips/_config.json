@@ -30,5 +30,13 @@
   "tc_frame_ms": 52,
   "last_frame_hold_frames": 0,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "pig_chips",
+  "clip": {
+    "range": [
+      6,
+      161
+    ],
+    "note": "dr2 pig_chips: frames 6 to 161"
+  }
 }

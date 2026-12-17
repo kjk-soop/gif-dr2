@@ -27,5 +27,13 @@
   "playback_speed": 1.0,
   "last_frame_hold_frames": 0,
   "keep_aspect": false,
-  "hstack": 1
+  "hstack": 1,
+  "source_pose": "base_make",
+  "clip": {
+    "range": [
+      7,
+      241
+    ],
+    "note": "frames 7-241 (previous range kept); only the time cap is lifted (user request 2026-12-11)"
+  }
 }
